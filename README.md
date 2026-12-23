@@ -32,11 +32,9 @@ An interactive page for exploring 3D transformations and camera controls, built 
 
 ## Skills
 
-| | |
-|---|---|
-| **Languages** | Java, C++, Python, JavaScript |
-| **Machine learning** | PyTorch, scikit-learn, NumPy, Pandas, OpenCV |
-| **Design** | Figma, Canva |
+- **Languages:** Java, C++, Python, JavaScript
+- **Machine learning:** PyTorch, scikit-learn, NumPy, Pandas, OpenCV
+- **Design:** Figma, Canva
 
 ## Highlights
 
